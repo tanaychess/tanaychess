@@ -10,7 +10,7 @@ Currently building **Codexo**, a full-stack online coding platform using Java, S
 
 ## 🚀 Featured Project
 
-### 🧩 Codexo *(In Progress)*
+### 🧩 Codexo
 
 A modern online coding platform featuring:
 
